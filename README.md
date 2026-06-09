@@ -8,7 +8,7 @@ Autós és gyalogos közlekedési lámpa Arduino UNO segítségével
 
 Elérhető: 
 <img width="1280" height="800" alt="Screenshot 2026-05-23 at 22 31 50" src="https://github.com/user-attachments/assets/7fe86989-5afc-4047-908d-0ed3ebb9780b" />
-https://www.tinkercad.com/things/9xqhhD0kbhv-autos-lampa-es-gyalogos-lampa-nyomogombbal-kerheto-atkeles/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall
+[https://www.tinkercad.com/things/9xqhhD0kbhv-autos-lampa-es-gyalogos-lampa-nyomogombbal-kerheto-atkeles/editel?returnTo=https%3A%2F%2Fwww.tinkercad.com%2Fdashboard%2Fdesigns%2Fall](https://www.tinkercad.com/things/84nhM9VqkkA-cool-tumelo?sharecode=j6-aEWw4V84dUJLL4Ab2vgy0LZFowL6fONo67HN1bx4)
 
 1. Bevezetés
 A Digitális technika II. tantárgy projektfeladatának célja egy egyszerű közlekedési lámpa rendszer elkészítése volt Arduino UNO mikrovezérlő segítségével. A projektet a TinkerCAD online szimulációs környezetben készítettem el, amely lehetőséget biztosít elektronikai áramkörök tervezésére, szimulálására és Arduino programok futtatására.
